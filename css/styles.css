@@ -1,5 +1,5 @@
 /* =========================================
-   Soundy: Equalizer for SoundCloud
+   Soundy: free music player and equalizer
    Marketing site styles
    ========================================= */
 
@@ -1876,6 +1876,84 @@ section {
   .cp-btn { width: 42px; height: 42px; }
   .cp-play { width: 52px; height: 52px; }
   .cp-tab { font-size: 12px; padding: 8px; }
+}
+
+/* ---------- Sound effects rack (index.html #effects) ----------
+   main.js switches the effects on and off one by one (.on). Off: grey
+   icon and switch. On: orange card, switch and a short per-effect icon
+   motion. Without JS every row stays on. */
+.fx-row {
+  transition: background 0.45s ease, border-color 0.45s ease, opacity 0.45s ease;
+}
+
+.fx-row .cp-meta { flex: 1; }
+
+.fx-rack.is-animated .fx-row:not(.on) { opacity: 0.6; }
+
+.fx-rack.is-animated .fx-row:not(.on) .cp-art {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-3);
+  box-shadow: none;
+}
+
+.fx-row .cp-art { transition: background 0.45s ease, color 0.45s ease, box-shadow 0.45s ease; }
+
+.fx-row.on {
+  border-color: rgba(255, 85, 0, 0.45);
+  background: rgba(255, 85, 0, 0.08);
+}
+
+.fx-switch {
+  flex-shrink: 0;
+  position: relative;
+  width: 44px;
+  height: 26px;
+  border-radius: 13px;
+  background: var(--sc-orange);
+  transition: background 0.35s ease;
+}
+
+.fx-knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  transform: translateX(18px);
+  transition: transform 0.35s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+.fx-rack.is-animated .fx-row:not(.on) .fx-switch { background: rgba(255, 255, 255, 0.14); }
+.fx-rack.is-animated .fx-row:not(.on) .fx-knob { transform: translateX(0); }
+
+/* A short motion on the icon when an effect switches on, one per effect. */
+.fx-row.pulse .cp-art svg { animation: fx-pop 0.9s ease; }
+.fx-row.pulse[data-fx="norm"] .cp-art svg { animation-name: fx-level; }
+.fx-row.pulse[data-fx="comp"] .cp-art svg { animation-name: fx-squeeze; }
+.fx-row.pulse[data-fx="reverb"] .cp-art svg { animation-name: fx-wave; }
+.fx-row.pulse[data-fx="xfeed"] .cp-art svg { animation-name: fx-sway; }
+.fx-row.pulse[data-fx="delay"] .cp-art svg { animation-name: fx-echo; }
+.fx-row.pulse[data-fx="dist"] .cp-art svg { animation-name: fx-jitter; }
+
+@keyframes fx-pop { 0%, 100% { transform: scale(1); } 40% { transform: scale(1.25); } }
+@keyframes fx-level { 0%, 100% { transform: scaleY(1); } 30% { transform: scaleY(1.5); } 60% { transform: scaleY(0.8); } }
+@keyframes fx-squeeze { 0%, 100% { transform: scale(1); } 35% { transform: scale(0.7); } 65% { transform: scale(1.1); } }
+@keyframes fx-wave { 0%, 100% { transform: translateY(0); opacity: 1; } 30% { transform: translateY(-3px); opacity: 0.6; } 60% { transform: translateY(2px); opacity: 1; } }
+@keyframes fx-sway { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-12deg); } 60% { transform: rotate(10deg); } }
+@keyframes fx-echo { 0%, 100% { transform: translateX(0); } 30% { transform: translateX(4px); } 55% { transform: translateX(-2px); } 75% { transform: translateX(2px); } }
+@keyframes fx-jitter { 0%, 100% { transform: translate(0); } 15% { transform: translate(-2px, 1px); } 30% { transform: translate(2px, -1px); } 45% { transform: translate(-1px, -2px); } 60% { transform: translate(2px, 1px); } 75% { transform: translate(-2px, 0); } }
+
+/* The effect switching right now is also lit in the text and the tags. */
+.fx-word { transition: color 0.4s ease, text-shadow 0.4s ease; }
+.fx-word.lit { color: var(--sc-orange); text-shadow: 0 0 18px rgba(255, 85, 0, 0.45); }
+.preset-tag[data-fx] { transition: background 0.4s ease, border-color 0.4s ease, color 0.4s ease, transform 0.4s ease; }
+.preset-tag[data-fx].lit { transform: translateY(-2px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-row.pulse .cp-art svg { animation: none !important; }
 }
 
 /* ---------- Mobile side gutters for article-level blocks ----------
