@@ -1,7 +1,7 @@
 {
-  "name": "Soundy: Equalizer for SoundCloud",
+  "name": "Soundy: Free Music Player with Equalizer",
   "short_name": "Soundy",
-  "description": "Free, no-ads, privacy-focused SoundCloud cloud music player with a 10-band equalizer for iPhone, iPad and Mac.",
+  "description": "Free, no-ads, privacy-focused player for free Creative Commons music, with a 10-band equalizer, for iPhone, iPad and Mac.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

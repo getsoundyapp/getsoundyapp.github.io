@@ -1,8 +1,9 @@
 # Soundy (getsoundy.app)
 
-Official marketing site for **Soundy: Equalizer for SoundCloud**, a free, no-ads,
-privacy-focused SoundCloud cloud music player for iPhone, iPad, Mac and CarPlay,
-with a 10-band equalizer, playback speed control and full CarPlay support.
+Official site for **Soundy**, a free, no-ads, privacy-focused music player for
+iPhone, iPad, Mac and CarPlay. It streams Creative Commons music from Jamendo and
+the Internet Archive with no account needed, and adds a 10-band equalizer, sound
+effects, playback speed control and a Library synced through iCloud.
 
 - App Store: <https://apps.apple.com/us/app/soundy-cloud-music-player-eq/id6778474045>
 - Support: <support@getsoundy.app>
@@ -12,7 +13,7 @@ with a 10-band equalizer, playback speed control and full CarPlay support.
 ```
 .
 ├── index.html         # Landing page
-├── support.html       # 30 FAQ + contact
+├── support.html       # 35 FAQ + contact
 ├── privacy.html       # Privacy policy
 ├── terms.html         # Terms of service
 ├── 404.html           # Custom 404
