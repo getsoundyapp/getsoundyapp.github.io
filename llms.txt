@@ -26,10 +26,10 @@ Soundy is an independent music player for Apple devices. It streams Creative Com
 
 ## App tabs
 
-- Discover: 15 moods (Happy, Energetic, Chill, Calm, Uplifting, Upbeat, Groovy, Dreamy, Romantic, Emotional, Sad, Dark, Epic, Nostalgic, Psychedelic), themes and activities (Party, Summer, Travel, Action, Film, Video Games, Meditation, Christmas), instruments (Piano, Acoustic Guitar, Electric Guitar, Synthesizer, Strings, Orchestra, Saxophone, Brass, Flute, Accordion, Harp), Featured on Jamendo, Popular this week, new releases, trending live concerts, popular and new netlabel releases, 78rpm records
-- Library: favorites, saved tracks, albums, artists, playlists and Internet Archive collections; your own playlists (create, rename, reorder, add any track); Recently Played; Continue Listening (resumes long tracks such as concerts where you left off)
-- Search: one search across all enabled sources with mixed results; scopes for tracks, albums, artists, playlists, concerts and collections; Browse Genres (22 genres such as Electronic, Hip-Hop, Rock, Pop, Jazz, Classical, Ambient, Metal, Folk, Blues, Reggae, World, Live, 78rpm); search inside a genre or mood
-- Settings: music sources, stream quality, network (Wi-Fi only or Wi-Fi + Cellular), audio output mode (Mixed mode), iCloud sync status
+- Discover: Continue Listening, Recently Played, Featured on Jamendo, Popular This Week, New Albums, Trending Live Concerts, Popular on Netlabels, New Netlabel Releases, From the 78rpm Archive; 15 moods (Happy, Energetic, Chill, Calm & Relaxing, Uplifting, Upbeat, Groovy, Dreamy, Romantic, Emotional, Sad, Dark, Epic, Nostalgic & Retro, Psychedelic); 8 themes and activities (Party, Summer, Travel, Action, Film & Cinematic, Video Game, Meditation, Christmas); 11 instruments (Piano, Acoustic Guitar, Electric Guitar, Synthesizer, Strings, Orchestra, Saxophone, Brass, Flute, Accordion, Harp)
+- Library: Favorites, My Playlists, Recently Played, Continue Listening (resumes long tracks such as concerts where you left off), Tracks, Albums, Artists, Saved Playlists, Collections; sort by date added, title, artist, duration, release date or source; your own playlists can be created, renamed, duplicated, reordered and edited; Add to Playlist, Add All to Playlist, and Save as My Playlist (copies an album or source playlist into your own)
+- Search: one search across all enabled sources with mixed results; scopes for tracks, albums, artists, playlists, concerts and collections; source filter; recent searches; Browse Genres with 22 genres (Electronic, Hip-Hop, Rock, Pop, Jazz, Classical, R&B, Dance, Indie, Ambient, Metal, Soul & Funk, Chill & Lounge, Soundtrack, Folk & Country, Blues, Reggae, World & Latin, Experimental, Instrumental, Live Concerts, 78rpm & Vintage); search inside a genre or mood; sort a genre by Popular This Week, Popular all time or Newest
+- Settings: music sources, stream quality, connection (Wi-Fi only or Wi-Fi + Cellular), audio output mode (Default or Mixed mode), Library & iCloud (sync status, delete all data), appearance (Dark, Light or System), language (44 languages), temporary files (size and clear)
 
 ## iCloud sync
 
@@ -55,23 +55,36 @@ Soundy is an independent music player for Apple devices. It streams Creative Com
 Six effects, each with presets and its own on/off switch, all working together with the equalizer in real time (65 effect presets in total):
 
 - Volume normalization (4 presets: Light, Standard, Strong, Night): evens out loudness between tracks
-- Compressor (10 presets: Transparent, Soft, Standard, Heavy, Voice / Podcast, Old Recordings, Late Night, Movie Dialog, Streaming Match, Maximum Loudness)
+- Compressor (10 presets: Transparent, Soft, Standard, Heavy, Spoken Word, Old Recordings, Late Night, Movie Dialog, Streaming Match, Maximum Loudness)
 - Reverb (13 presets, including Small Room, Medium Room, Large Room, Medium Hall, Large Hall, Plate, Medium Chamber, Large Chamber, Cathedral)
 - Crossfeed for headphones (6 presets: Subtle, Chu Moy, Strong, Jan Meier, Speaker-like, Vintage Stereo): blends a little of each channel into the other so headphones sound less tiring
 - Delay (10 presets: Slapback, Doubler, Short Echo, Standard, Tape Echo, Bright Echo, Long Echo, Dub, Spacious, Ambient)
-- Distortion and creative effects (22 presets, such as Lo-Fi, Broken Speaker, Cellphone Concert, Radio Tower, Alien Chatter, Waves)
+- Distortion and creative effects (22 presets, such as Drums Lo-Fi, Drums Bit Brush, Broken Speaker, Cellphone Concert, Decimated 1 to 4, Distorted Funk, Golden Pi, Radio Tower, Alien Chatter, Cosmic Interference, Waves)
 
 ## Playback details
 
 - Playback speed: 0.25x to 3x in 12 steps (0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3), pitch preserved
 - Signal path: tap the format line under the progress bar (for example "FLAC · 900 kbps · 48K · Stereo") to see source format, decoder, sample rate conversion, active effects, output device, sample rate and latency
 - Automatic output sample rate: plays at the highest rate the output supports (for example 48 kHz on the speaker and Bluetooth, up to 384 kHz on a USB DAC), converting each track once
-- Gapless queue, shuffle, repeat, Play Next / Play Later, drag to reorder the queue, waveform progress bar for Jamendo tracks
+- Gapless queue, shuffle, repeat (remembered across launches), Play Next / Play Later, drag to reorder the queue, Related tracks in the queue, seekable waveform progress bar for Jamendo tracks
+- Share: shares the track's or item's page on Jamendo or the Internet Archive
 - Background playback, lock screen and Control Center controls
 - AirPlay (HomePod, Apple TV, AirPlay 2 speakers)
 - Mixed mode (Settings > Audio output mode): plays alongside other apps (navigation, games, video) instead of pausing them
 - CarPlay: full CarPlay app with Discover, Library, Search (voice search and genre browsing) and Settings tabs; Now Playing with shuffle, repeat, equalizer, playback speed, favorite (heart) and Up Next queue; no sign-in needed
-- Streaming only: no downloads or offline mode
+- Streaming only: no downloads or offline mode (a small automatic cache lets recent tracks replay)
+
+## Not available (to avoid wrong answers)
+
+- No offline downloads, no sleep timer (use the iPhone Clock app timer with "Stop Playing"), no crossfade, no lyrics
+- No Siri, Shortcuts, widgets or Live Activities; CarPlay has its own in-app voice search
+- No import of your own audio files or of playlists from other services
+- The equalizer and effects apply only to music played in Soundy, not to other apps
+- No major-label catalog: music comes only from Jamendo and the Internet Archive
+
+## Languages
+
+- The app is available in 44 languages, including English, Spanish, Brazilian Portuguese, French, German, Italian, Japanese, Korean, Simplified and Traditional Chinese, Arabic, Hindi, Russian, Ukrainian and Turkish. Change it in Settings > Language
 
 ## Licenses and credits
 
@@ -108,18 +121,79 @@ Six effects, each with presets and its own on/off switch, all working together w
 - Can I reuse the music? It depends on each track's license, shown in Info & Credits.
 - Does Soundy track me? No: no analytics, no ads, no tracking, no developer servers.
 - CarPlay? Yes, with Discover, Library, Search and Settings, plus equalizer and playback speed on Now Playing.
+- HomePod? Yes, through AirPlay from the iPhone, no Apple Music subscription needed.
+- Sleep timer? Not built in; use the iPhone Clock app timer and choose Stop Playing.
+- Can it play my own files or import playlists? No. It streams only from Jamendo and the Internet Archive.
+- Does the equalizer work on Spotify or Apple Music? No. iOS apps cannot process other apps' audio; it applies to music played in Soundy.
+- Languages? 44, selectable in Settings > Language.
 
 ## Site structure
 
-- Home (https://getsoundy.app/): app overview, features, equalizer and playback speed showcases, privacy section, FAQ, download link
-- How-To Guides hub (https://getsoundy.app/how-to/): step-by-step guides
-  - How to Use the Equalizer in Soundy on iPhone, iPad and Mac (https://getsoundy.app/how-to/how-to-use-equalizer-iphone-ipad-mac.html)
-  - How to Change Playback Speed in Soundy (iPhone, iPad and Mac) (https://getsoundy.app/how-to/how-to-change-playback-speed-iphone-ipad-mac.html)
-  - How to Play Music Alongside Other Apps on iPhone, iPad and Mac (https://getsoundy.app/how-to/how-to-mix-music-with-other-apps-iphone-ipad-mac.html)
-  - How to Use Soundy with CarPlay on iPhone (https://getsoundy.app/how-to/how-to-use-soundy-with-carplay-iphone.html)
+- Home (https://getsoundy.app/): app overview, features, music sources, equalizer, sound effects and playback speed showcases, animated CarPlay preview, privacy section, FAQ, download link
+- How-To Guides hub (https://getsoundy.app/how-to/): 43 step-by-step guides for listening to free music and tuning sound on iPhone, iPad, Mac and CarPlay. Every guide has a quick answer, numbered steps, an FAQ and JSON-LD (HowTo, FAQPage, Article, BreadcrumbList)
+
+### How-To: Free music and alternatives
+
+- [The Best Free Music Player for iPhone in 2027 (No Ads, No Subscription)](https://getsoundy.app/how-to/best-free-music-player-iphone-2027.html): What "free" really means for iPhone music apps in 2027, an honest comparison of the options, and how to start listening with Soundy: no ads, no account, no paid tier.
+- [How to Play Free Music on iPhone Without Ads or Subscriptions](https://getsoundy.app/how-to/how-to-play-free-music-without-ads-iphone.html): Stream free, legal music on iPhone with no ads, no subscription and no sign-up. Background playback, lock screen controls, playlists and an equalizer included.
+- [A Free Spotify Alternative for iPhone With No Ads](https://getsoundy.app/how-to/free-spotify-alternative-no-ads-iphone.html): Spotify Free has ads and Premium costs money. An honest comparison with a free, ad-free player for independent music, with unlimited skips and CarPlay.
+- [A Free Apple Music and YouTube Music Alternative for iPhone, With No Ads or Subscription](https://getsoundy.app/how-to/free-apple-music-youtube-music-alternative-iphone.html): Apple Music needs a subscription and YouTube Music's free tier has ads and limits. An honest comparison, and a free alternative with background play and CarPlay.
+- [A Private Music App for iPhone With No Account and No Tracking](https://getsoundy.app/how-to/private-music-app-no-account-no-tracking-iphone.html): No account, no ads, no analytics, no tracking SDKs and no developer servers. What Soundy does and does not do with your data, and how to delete it.
+
+### How-To: Music sources and licensing
+
+- [How to Play Jamendo Music on iPhone](https://getsoundy.app/how-to/how-to-play-jamendo-music-iphone.html): Stream Jamendo's free Creative Commons music on iPhone. Browse Featured and Popular This Week, search artists and playlists, save favorites and play in CarPlay.
+- [How to Listen to Live Concerts and Music from the Internet Archive on iPhone](https://getsoundy.app/how-to/how-to-listen-internet-archive-concerts-music-iphone.html): Stream Live Music Archive concerts, netlabel releases and 78rpm records from archive.org. Search by band, resume long shows and play lossless FLAC.
+- [How to Listen to Grateful Dead and Jam Band Concerts for Free on iPhone](https://getsoundy.app/how-to/how-to-listen-grateful-dead-jam-band-concerts-free-iphone.html): Search Grateful Dead and other taper-friendly bands on the Live Music Archive, resume three-hour shows where you stopped, and stream FLAC in the car or at home.
+- [How to Listen to Old 1920s to 1940s Music and 78rpm Records on iPhone for Free](https://getsoundy.app/how-to/how-to-listen-to-78rpm-vintage-records-iphone.html): Stream digitized 78rpm records from the 1920s to 1940s: early jazz, blues, swing and more. Search the archive and smooth out crackle and hiss.
+- [How to Find Free Creative Commons Music for YouTube Videos and Podcasts on iPhone](https://getsoundy.app/how-to/free-creative-commons-music-for-videos-podcasts-iphone.html): Find Creative Commons music for YouTube, podcasts and social posts, read each track's license in Info & Credits, and credit the artist the right way.
+
+### How-To: Discovery by genre, mood and activity
+
+- [How to Discover New Music for Free on iPhone](https://getsoundy.app/how-to/how-to-discover-new-music-free-iphone.html): Seven free ways to find music you have never heard: moods, instruments, new releases, Popular This Week, live concerts and netlabels. No ads, no tracking.
+- [How to Search and Play Music by Genre and Mood for Free on iPhone](https://getsoundy.app/how-to/how-to-find-music-by-genre-and-mood-free-iphone.html): Browse 22 genres, 15 moods, themes and instruments, search inside any of them, and play free music that matches your moment. No ads, no subscription.
+- [How to Listen to Classical Music on iPhone for Free, Without Ads or Subscriptions](https://getsoundy.app/how-to/how-to-listen-to-classical-music-free-iphone.html): Piano, strings, orchestra and historical recordings with no ads and no subscription. Search by composer, stream FLAC when available and add concert hall reverb.
+- [Free Jazz and Blues Music on iPhone With No Ads](https://getsoundy.app/how-to/free-jazz-blues-music-iphone.html): Independent jazz, lounge, soul, funk and blues, plus early jazz and blues on vintage 78rpm records. Free, ad-free, with a Jazz preset to warm it up.
+- [Free Electronic and Dance Music on iPhone: EDM, House and Synthwave](https://getsoundy.app/how-to/free-electronic-edm-dance-music-iphone.html): EDM, house, techno and synthwave from independent producers and netlabels, free with no ads. Plus the presets that make it hit.
+- [Free Hip-Hop Instrumentals and Beats on iPhone](https://getsoundy.app/how-to/free-hip-hop-instrumentals-beats-iphone.html): Boom bap, trap and lo-fi instrumentals for listening and freestyle practice, free with no ads, with tempo control and a quick license check before you record.
+- [Free Latin and World Music on iPhone With No Ads](https://getsoundy.app/how-to/free-latin-world-music-iphone.html): Salsa, cumbia, bossa nova, flamenco, reggae and Afrobeat, free with no ads, plus a Latin preset and an app available in Spanish and Portuguese.
+- [Free Video Game, Epic and Cinematic Music on iPhone (Great for D&D)](https://getsoundy.app/how-to/free-video-game-epic-cinematic-music-iphone.html): Video game, epic and cinematic music with no ads, plus scene playlists for D&D and tabletop RPGs: tavern, battle, exploration and dungeon.
+- [Free Sad and Romantic Music on iPhone, by Mood](https://getsoundy.app/how-to/free-sad-romantic-music-by-mood-iphone.html): Sad, emotional, nostalgic and romantic moods with piano, strings and acoustic guitar. Free, ad-free playlists for heartbreak, rainy days and date night.
+- [How to Find Free Workout Music for the Gym and Running on iPhone](https://getsoundy.app/how-to/how-to-find-free-workout-music-gym-running-iphone.html): High-energy music for the gym, running and training with no ads between songs. Build a workout playlist, boost the bass and nudge the tempo up.
+- [Free Relaxing Music for Ambient, Massage, Yoga and Meditation on iPhone](https://getsoundy.app/how-to/free-relaxing-music-ambient-yoga-massage-iphone.html): Calm, ambient, yoga, massage and meditation music with no ads to break the mood. Find the right sounds, soften them with effects and play on a speaker.
+- [Free Sleep Music on iPhone With No Ads, and How to Stop It Automatically](https://getsoundy.app/how-to/free-sleep-music-no-ads-iphone.html): Calm, ambient sleep music with no ads to wake you, a steady low volume, and an automatic stop using the iPhone Clock timer.
+- [Free Study, Focus and Lo-Fi Music on iPhone With No Ads](https://getsoundy.app/how-to/free-study-focus-music-iphone.html): Instrumental, ambient, piano and lo-fi style music for studying and deep work, with no ads to break concentration. Plus a lo-fi effect for any track.
+- [How to Start a Party With Free Dance Music on iPhone](https://getsoundy.app/how-to/how-to-play-free-party-music-iphone.html): Party theme, Popular This Week and upbeat moods, a queue that takes requests, the Dance preset and AirPlay to your speakers. No ads to stop the dancing.
+- [Free Christmas Music for iPhone: Play Holiday Songs With No Ads](https://getsoundy.app/how-to/free-christmas-music-iphone.html): Holiday songs, carols, vintage 78rpm Christmas records and festive instrumentals with no ads. Build a holiday playlist and play it on HomePod or in CarPlay.
+- [Free Road Trip Music in CarPlay With No Ads](https://getsoundy.app/how-to/free-road-trip-music-carplay-iphone.html): Build a road trip playlist from Travel and Summer, search by voice on the road, keep navigation audible with Mixed mode and control mobile data.
+
+### How-To: Sound quality, equalizer and effects
+
+- [How to Use the Equalizer in Soundy on iPhone, iPad & Mac](https://getsoundy.app/how-to/how-to-use-equalizer-iphone-ipad-mac.html): Turn on Soundy's 10-band equalizer, pick from 22 presets like Bass Booster and Rock, build your own curve, and add sound effects such as reverb, crossfeed and volume normalization.
+- [The Best Equalizer Settings for iPhone Music, by Genre, Headphones and Speakers](https://getsoundy.app/how-to/best-equalizer-settings-iphone-music.html): Exact 10-band EQ curves for bass, vocals, rock, classical, podcasts, AirPods and small speakers, plus the rule that keeps boosted music from distorting.
+- [The Best Free Bass Booster for iPhone With No Ads](https://getsoundy.app/how-to/best-free-bass-booster-iphone-no-ads.html): Bass Booster and Deep presets, plus 32, 64 and 125 Hz sliders on a 10-band equalizer. Clean, deep bass for free, with no ads or subscription.
+- [How to Make Music Louder on iPhone for Free, Without a Volume Booster Subscription](https://getsoundy.app/how-to/how-to-make-music-louder-iphone-free.html): Check two iOS volume settings, then use the Loudness preset, the Maximum Loudness compressor and normalization to make music louder for free.
+- [How to Turn On Volume Normalization, Reverb and Other Sound Effects on iPhone for Free](https://getsoundy.app/how-to/how-to-turn-on-volume-normalization-reverb-sound-effects-iphone.html): Switch on volume normalization, compressor, reverb, crossfeed, delay and distortion for every track. Six effects, 65 presets, free with no in-app purchases.
+- [How to Make Headphones Sound Better on iPhone With Crossfeed](https://getsoundy.app/how-to/how-to-make-headphones-sound-better-crossfeed-iphone.html): Crossfeed blends a little of each channel into the other so headphones sound more natural and less tiring. What each preset does and how to turn it on.
+- [How to Make AirPods and Headphones Sound Better on iPhone](https://getsoundy.app/how-to/how-to-make-airpods-headphones-sound-better-iphone.html): Fit, iOS Headphone Accommodations, then a free 10-band equalizer, crossfeed and high-quality streams for AirPods and any headphones.
+- [How to Make the iPhone Speaker and Bluetooth Speakers Sound Better](https://getsoundy.app/how-to/how-to-make-iphone-speaker-bluetooth-speaker-sound-better.html): Small Speakers preset, smart bass cuts, steady volume and placement tips for clearer music on the iPhone speaker and portable speakers.
+- [How to Listen to Music Quietly at Night on iPhone Without Volume Jumps](https://getsoundy.app/how-to/how-to-listen-to-music-quietly-at-night-iphone.html): Stop sudden loud tracks at night. Volume normalization Night plus the Late Night compressor keep music quiet and even for listening in bed.
+- [How to Stream Lossless FLAC Music for Free on iPhone](https://getsoundy.app/how-to/how-to-stream-lossless-flac-music-free-iphone.html): Set Stream quality to High for free lossless FLAC when available, confirm it in the signal path, and get the most from headphones or a USB DAC.
+
+### How-To: Playback, devices and library
+
+- [How to Change Playback Speed in Soundy (iPhone, iPad & Mac)](https://getsoundy.app/how-to/how-to-change-playback-speed-iphone-ipad-mac.html): Speed up or slow down any track or live recording from 0.25× to 3×, with the pitch preserved. Your speed is remembered, in the app and in CarPlay.
+- [How to Slow Down a Song Without Changing Pitch on iPhone to Learn Guitar or Piano](https://getsoundy.app/how-to/how-to-slow-down-song-without-changing-pitch-iphone.html): Slow any track to 0.75×, 0.5× or 0.25× without changing the key, so you can learn guitar, piano or any instrument by ear. Free, with precise seeking.
+- [How to Play Music Alongside Other Apps (Mixed Mode)](https://getsoundy.app/how-to/how-to-mix-music-with-other-apps-iphone-ipad-mac.html): Keep your music playing over navigation, games and video. Turn on Soundy's Mixed mode so it plays alongside other apps instead of pausing them.
+- [How to Use Soundy with CarPlay on iPhone](https://getsoundy.app/how-to/how-to-use-soundy-with-carplay-iphone.html): Play free music on your car screen with no sign-in. Browse Discover and your Library, search by voice or genre, and control the equalizer and speed from Now Playing.
+- [How to Play Free Music on HomePod Without Apple Music](https://getsoundy.app/how-to/how-to-play-free-music-on-homepod-without-apple-music.html): No Apple Music subscription? AirPlay free, legal music from your iPhone to HomePod or HomePod mini with no ads, plus equalizer and steady volume.
+- [How to Make Free Music Playlists and Sync Them Between iPhone and iPad](https://getsoundy.app/how-to/how-to-make-playlists-sync-iphone-ipad-icloud.html): Create, rename, reorder and duplicate playlists, copy any album into your own, and sync it all between iPhone, iPad and Mac through your private iCloud.
+- [How to Save Mobile Data When Streaming Music on iPhone](https://getsoundy.app/how-to/how-to-save-mobile-data-streaming-music-iphone.html): Wi-Fi only mode, Data Saver quality and real numbers on how much data an hour of streaming uses. Keep music playing without blowing your plan.
+
 - Support (https://getsoundy.app/support.html): 35 FAQs with JSON-LD `FAQPage` schema; covers getting started, music sources, Library, iCloud sync, stream quality, equalizer, sound effects, playback speed, signal path, sample rate, Mixed mode, CarPlay, AirPlay, licenses, troubleshooting, privacy, contact
-- Privacy Policy (https://getsoundy.app/privacy.html)
-- Terms of Service (https://getsoundy.app/terms.html)
+- Privacy Policy (https://getsoundy.app/privacy.html): what stays on the device, private iCloud sync, the services Soundy connects to, app identification (User-Agent), no analytics, crash reporting or ads, the App Store review prompt, children, data retention and deletion, privacy rights, contact
+- Terms of Service (https://getsoundy.app/terms.html): what Soundy is, no account, music licenses and attribution, Soundy does not host or own the music, content availability, third-party services and their terms, acceptable use, copyright and license concerns, warranties and liability, governing law, contact
+- Retired URLs: the old SoundCloud-era how-to pages under https://getsoundy.app/how-to/ redirect to the home page
 
 ## Navigation (identical on every page)
 
