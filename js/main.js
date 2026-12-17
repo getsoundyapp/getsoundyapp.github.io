@@ -100,6 +100,68 @@
     }
   }
 
+
+  // CarPlay showcase: cycle the tabs (sliding highlight + panel), and toggle
+  // play / pause with a press. Runs only while on screen. Reduced motion: static.
+  var cp = document.querySelector('.cp-anim');
+  if (cp && !reduce) {
+    var tabs = Array.prototype.slice.call(cp.querySelectorAll('.cp-tab'));
+    var panels = Array.prototype.slice.call(cp.querySelectorAll('.cp-panel'));
+    var indicator = cp.querySelector('.cp-tab-indicator');
+    var play = cp.querySelector('.cp-play');
+    var status = cp.querySelector('.cp-status');
+    var bar = cp.querySelector('.cp-progress b');
+    var cpTimer = null, cpStep = 0, cur = 0, progress = 38;
+    var STATUS = ['Live concert recording', 'From your Library', 'Voice search result', 'Mixed mode on'];
+
+    function moveIndicator() {
+      var t = tabs[cur];
+      indicator.style.width = t.offsetWidth + 'px';
+      indicator.style.height = t.offsetHeight + 'px';
+      indicator.style.transform = 'translate(' + t.offsetLeft + 'px,' + t.offsetTop + 'px)';
+    }
+    function showTab(n) {
+      var prev = panels[cur];
+      cur = n;
+      tabs.forEach(function (t, k) { t.classList.toggle('active', k === n); });
+      prev.classList.remove('active');
+      prev.classList.add('leaving');
+      setTimeout(function () { prev.classList.remove('leaving'); }, 500);
+      panels[n].classList.add('active');
+      moveIndicator();
+    }
+    function setPlaying(on) {
+      play.classList.add('press');
+      setTimeout(function () { play.classList.remove('press'); }, 180);
+      cp.classList.toggle('is-playing', on);
+      if (status) status.textContent = on ? STATUS[cur] : 'Paused';
+    }
+    // Every step advances progress while playing; every 2 steps switch tab;
+    // pause briefly once per full tab cycle.
+    function cpTick() {
+      cpStep += 1;
+      var playing = cp.classList.contains('is-playing');
+      if (playing && bar) { progress = progress >= 92 ? 8 : progress + 6; bar.style.width = progress + '%'; }
+      if (cpStep % 8 === 5) { setPlaying(false); return; }
+      if (cpStep % 8 === 6) { setPlaying(true); return; }
+      if (cpStep % 2 === 0) { showTab((cur + 1) % tabs.length); if (status && playing) status.textContent = STATUS[cur]; }
+    }
+    function cpStart() { if (!cpTimer) { moveIndicator(); cpTimer = setInterval(cpTick, 1600); } }
+    function cpStop() { clearInterval(cpTimer); cpTimer = null; }
+
+    cp.classList.add('is-animated');
+    cp.classList.add('is-playing');
+    moveIndicator();
+    window.addEventListener('resize', moveIndicator);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) cpStart(); else cpStop(); });
+      }, { threshold: 0.25 }).observe(cp);
+    } else {
+      cpStart();
+    }
+  }
+
   // Year in footer
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
